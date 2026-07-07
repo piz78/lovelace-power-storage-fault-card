@@ -2,7 +2,7 @@
 
 Eine Lovelace-Card für Home Assistant, die Fehlerperioden der RCT Power Hausbatterie übersichtlich darstellt.
 
-![Beispiel-Screenshot](screenshot.png)
+![Beispiel-Screenshot](rct-storage-fault-cart.jpg)
 
 ## Features
 
